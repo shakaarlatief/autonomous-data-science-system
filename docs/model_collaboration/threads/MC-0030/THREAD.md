@@ -1704,3 +1704,7 @@ The resulting owner-upload source pack path is .ads-private/p03_legacy_independe
     REAL_GOLD_ANSWERER_ISOLATION=NOT_QUALIFIED
     FORMAL_M6_ATTEMPTS_USED=0
     NEXT=OWNER_FRESH_INDEPENDENT_LEGACY65_AUTHOR_RELAY
+
+## Legacy-65 candidate reference received; independent second review next, Checkpoint 963
+
+Research 702 / Validation 398 / Message 117 preserve the first independent legacy reference safe receipt, 3789 bytes SHA-256 fcda31cf23573898a7fc683d95d43259849db62ff8dbe04c00be50acc5592899. The first author reports nine documentary-supported cases, zero material holds, 65/65 source verifications and 585 source-case classifications. Private V01 is reported 1719440 bytes SHA-256 9b2508d9126128caf35027c32e4995b4a2ed6ab8dca297c2298c895c186648b6, never inspected by exposed coordinator. Targeted reading and provisional exclusions remain open. Prospective second-review brief binds both inputs, preserves nine original questions and V01, resolves only through source evidence, marks unresolved material ambiguity HOLD, and keeps reviewed V02 and question-only packet owner-held. Only safe aggregate returns here. No legacy arm construction before neutral reference freeze; no formal M6 attempt or heldout draw. Next human owner relay to distinct fresh reviewer. Actual Level B custody/exclusion remains open without extra storage requirement.
